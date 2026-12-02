@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bounty-recon-kit"
+version = "0.1.0"
+description = "Bug-bounty recon pipeline — subdomains, live hosts, tech detection and redirect-param discovery in one CLI."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "Lavish Gangwar" }]
+keywords = ["bug-bounty", "recon", "subdomain", "appsec", "pentesting"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+]
+
+[project.scripts]
+bounty-recon-kit = "bounty_recon_kit.cli:main"
+
+[tool.setuptools]
+packages = ["bounty_recon_kit"]
+
+[tool.setuptools.package-data]
+bounty_recon_kit = ["wordlist.txt"]
