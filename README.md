@@ -4,6 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
 
+By [Lavish Gangwar](https://mrvempiree.github.io/portfolio/lavish-gangwar.html) ([@MrVempiree](https://github.com/MrVempiree)), Cybersecurity Researcher.
+
 **Bug-bounty recon pipeline — subdomains, live hosts, tech detection and redirect-param discovery in one CLI.**
 
 ## What it does
@@ -195,3 +197,7 @@ automation, reconnaissance pipeline.
 ## License
 
 MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Lavish Gangwar.
+
+## Author
+
+Author: [Lavish Gangwar](https://mrvempiree.github.io/portfolio/lavish-gangwar.html) — Cybersecurity Researcher, also known as Mr Vempire ([@MrVempiree on GitHub](https://github.com/MrVempiree)). Portfolio: [mrvempiree.github.io/portfolio](https://mrvempiree.github.io/portfolio/).
